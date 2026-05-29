@@ -1,0 +1,32 @@
+def chatbot():
+    print("Chatbot: Hello! Type 'bye' to exit.")
+
+    while True:
+        user = input("You: ").lower()
+
+        if user == "hello" or user == "hi":
+            print("Chatbot: Hi there!")
+
+        elif user == "how are you":
+            print("Chatbot: I'm fine, thanks!")
+
+        elif user == "what is your name":
+            print("Chatbot: My name is Python Chatbot.")
+
+        elif user == "who created you":
+            print("Chatbot: I was created using Python.")
+
+        elif user == "tell me a joke":
+            print("Chatbot: Why do programmers prefer dark mode? Because light attracts bugs!")
+
+        elif user == "help":
+            print("Chatbot: You can ask questions like hello, how are you, tell me a joke, and bye.")
+
+        elif user == "bye":
+            print("Chatbot: Goodbye!")
+            break
+
+        else:
+            print("Chatbot: Sorry, I don't understand that.")
+
+chatbot()
